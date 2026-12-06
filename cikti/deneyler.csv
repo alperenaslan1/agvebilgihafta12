@@ -1,0 +1,18 @@
+deney,senaryo,alarm_kurali,sure_esigi_s,TP,FN,FP,TN,tespit_orani,yanlis_alarm_orani
+1 Temel (v1),rehber,Y ve (P veya S),1280.5,4,0,23,1977,1.0,0.0115
+2 Politikaya 5228 eklendi,rehber,Y ve (P veya S),1280.5,4,0,12,1988,1.0,0.006
+3 Yalniz TCP,rehber,Y ve (P veya S),1280.5,4,0,11,1989,1.0,0.0055
+4 v2 = 2 + 3,rehber,Y ve (P veya S),1280.5,4,0,0,2000,1.0,0.0
+4 v2 = 2 + 3,LPORT=443,Y ve (P veya S),1280.5,1,3,0,2000,0.25,0.0
+4 v2 = 2 + 3,kisa oturum 20 s,Y ve (P veya S),1280.5,4,0,0,2000,1.0,0.0
+4 v2 = 2 + 3,443 + kisa,Y ve (P veya S),1280.5,0,4,0,2000,0.0,0.0
+4 v2 = 2 + 3,dis saldirgan 443,Y ve (P veya S),1280.5,0,4,0,2000,0.0,0.0
+"5 v2, esik %90",rehber,Y ve (P veya S),41.9,4,0,0,2000,1.0,0.0
+"6 v2, esik %99",rehber,Y ve (P veya S),5786.8,4,0,0,2000,1.0,0.0
+"7 v2, yalniz Y ve S",rehber,Y ve S,1280.5,1,3,0,2000,0.25,0.0
+"8 v2, yalniz Y ve H",rehber,Y ve H,1280.5,4,0,0,2000,1.0,0.0
+9 v3 = v2 + H,rehber,Y ve (P veya S veya H),1280.5,4,0,0,2000,1.0,0.0
+9 v3 = v2 + H,LPORT=443,Y ve (P veya S veya H),1280.5,4,0,0,2000,1.0,0.0
+9 v3 = v2 + H,kisa oturum 20 s,Y ve (P veya S veya H),1280.5,4,0,0,2000,1.0,0.0
+9 v3 = v2 + H,443 + kisa,Y ve (P veya S veya H),1280.5,4,0,0,2000,1.0,0.0
+9 v3 = v2 + H,dis saldirgan 443,Y ve (P veya S veya H),1280.5,0,4,0,2000,0.0,0.0

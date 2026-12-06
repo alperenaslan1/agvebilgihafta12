@@ -1,0 +1,5 @@
+ts,src_ip,src_port,dst_ip,dst_port,proto,duration_s,orig_bytes,resp_bytes,etiket,kaynak
+2026-12-01T10:15:04,10.0.2.5,49158,10.0.2.4,4444,tcp,1260,48200,412000,reverse,"Rehber s.15/17 EternalBlue session 1 (10.0.2.4:4444 -> 10.0.2.5:49158); sure ve bayt varsayim"
+2026-12-01T11:02:41,10.0.2.5,49203,10.0.2.4,5360,tcp,930,35100,239500,reverse,"Rehber s.22 msfvenom maliyet.exe + multi/handler (10.0.2.4:5360 -> 10.0.2.5:49203); stage 201798 bayt rehberde, sure varsayim"
+2026-12-01T11:40:12,10.0.2.5,49210,10.0.2.4,4444,tcp,1580,52800,398000,reverse,"Rehber s.40 EternalBlue session 2 (10.0.2.4:4444 -> 10.0.2.5:49210); sure ve bayt varsayim"
+2026-12-01T13:25:57,10.0.2.3,41872,10.0.2.4,4444,tcp,720,30400,188000,reverse,"Rehber s.35 Tomcat WAR payload, Metasploitable 10.0.2.3 -> handler 10.0.2.4:4444; kaynak port, sure ve bayt varsayim"
